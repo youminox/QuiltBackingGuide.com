@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg-canvas: #faf7f2;
+  --bg-card: #ffffff;
+  --bg-tinted: #f2ece1;
+  --ink-primary: #182232;
+  --ink-secondary: #435066;
+  --accent-terracotta: #c85a32;
+  --accent-terracotta-dark: #a54623;
+  --accent-sage: #2a6a54;
+  --accent-brass: #b47b26;
+  --border-subtle: #e4dbcd;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display), Georgia, Cambria, "Times New Roman", serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Subtle quilter's cutting-mat drafting grid texture */
+.quilt-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(24, 34, 50, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 34, 50, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Marquee animation for quilting specs strip */
+@keyframes qbg-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-qbg-marquee {
+  display: flex;
+  width: max-content;
+  animation: qbg-marquee 38s linear infinite;
+}
+
+.animate-qbg-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* GSAP / Reveal utilities */
+.reveal-up {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-qbg-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
