@@ -57,7 +57,7 @@ for (const item of plan) {
     txCount++;
     minTxWords = Math.min(minTxWords, a.wordCount);
     maxTxWords = Math.max(maxTxWords, a.wordCount);
-    if (a.wordCount < 1100) errors.push(`TX < 1100 words (${a.wordCount}): ${a.slug}`);
+    if (a.wordCount < 1100 || a.wordCount > 1800) errors.push(`TX out of 1100-1800 range (${a.wordCount}): ${a.slug}`);
     if (!a.image) {
       errors.push(`TX missing image field: ${a.slug}`);
     } else {
@@ -76,7 +76,7 @@ for (const item of plan) {
     infoCount++;
     minInfoWords = Math.min(minInfoWords, a.wordCount);
     maxInfoWords = Math.max(maxInfoWords, a.wordCount);
-    if (a.wordCount < 850) errors.push(`INFO < 850 words (${a.wordCount}): ${a.slug}`);
+    if (a.wordCount < 850 || a.wordCount > 1300) errors.push(`INFO out of 850-1300 range (${a.wordCount}): ${a.slug}`);
     if (a.image !== null) errors.push(`INFO has non-null image: ${a.slug}`);
     const forbiddenImg = path.join(IMAGES_DIR, `${a.slug}.webp`);
     if (fs.existsSync(forbiddenImg)) errors.push(`INFO has image file on disk: ${a.slug}`);
