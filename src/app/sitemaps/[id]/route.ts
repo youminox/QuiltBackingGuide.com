@@ -62,6 +62,7 @@ export async function GET(
       { loc: `${SITE_URL}/terms-of-service`, lastmod: now, priority: "0.3" },
       { loc: `${SITE_URL}/legal-notice`, lastmod: now, priority: "0.3" },
       { loc: `${SITE_URL}/contact`, lastmod: now, priority: "0.3" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja`, lastmod: now, priority: "0.7" },
     ];
   } else if (id === "transactional.xml") {
     entries = all

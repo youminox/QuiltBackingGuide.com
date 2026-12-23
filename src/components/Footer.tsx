@@ -19,7 +19,7 @@ export default function Footer() {
               Precision quilt backing yardage math, scaled horizontal vs. vertical cutting diagrams, leftover binding calculators, and independent comparisons of wide-back fabrics, acrylic rulers, self-healing mats, and rotary cutters.
             </p>
             <p className="mt-4 text-xs leading-relaxed text-[#94a3b8]">
-              {SITE_DOMAIN} is operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}). Contact:{" "}
+              Editorial &amp; publisher desk ({LEGAL_OWNER.location}). Contact:{" "}
               <a
                 href={`mailto:${LEGAL_OWNER.email}`}
                 className="underline hover:text-white"
@@ -88,7 +88,14 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-white/10 pt-6 text-xs text-[#94a3b8] flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — {LEGAL_OWNER.name}. All rights reserved.
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja"
+              className="font-semibold text-[#f3c98b] underline underline-offset-4 hover:text-white transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             As an Amazon Associate, we earn from qualifying purchases.
