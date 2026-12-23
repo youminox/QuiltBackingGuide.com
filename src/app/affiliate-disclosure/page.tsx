@@ -22,7 +22,7 @@ export default function AffiliateDisclosurePage() {
           As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.
         </p>
         <p>
-          Outbound product links to Amazon.com use our official tracking ID (<code>{AMAZON_TAG_US}</code>) and outbound links to Amazon.es use our official European tracking ID (<code>{AMAZON_TAG_ES}</code>). Every affiliate link is explicitly tagged with <code>rel=&quot;nofollow sponsored&quot;</code> in accordance with Google Search Essentials and FTC endorsement guidelines.
+          Outbound product links to Amazon.com use our official tracking ID (<code>{AMAZON_TAG_US}</code>) and outbound links to Amazon.es use our official European tracking ID (<code>{AMAZON_TAG_ES}</code>). Every affiliate link is clearly disclosed in accordance with FTC endorsement guidelines.
         </p>
         <p>
           Clicking an affiliate link never increases the price you pay on Amazon. Product prices, bolt availability, and specifications can change at any time on Amazon&apos;s marketplace.
